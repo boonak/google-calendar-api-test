@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Calendar API Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Google Calendar API Test</h1>
+        
+        <!-- Event Form -->
+        <div class="form-section">
+            <h2 id="form-title">Create New Event</h2>
+            <form id="event-form">
+                <input type="hidden" id="event-id" value="">
+                
+                <div class="form-group">
+                    <label for="event-topic">Event Topic:</label>
+                    <input type="text" id="event-topic" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="event-details">Event Details:</label>
+                    <textarea id="event-details" rows="3"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="start-datetime">Start Date & Time:</label>
+                    <input type="datetime-local" id="start-datetime" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="end-datetime">End Date & Time:</label>
+                    <input type="datetime-local" id="end-datetime" required>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="submit" id="submit-btn">Create Event</button>
+                    <button type="button" id="cancel-btn" style="display: none;">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Events List -->
+        <div class="events-section">
+            <h2>Upcoming Events</h2>
+            <button id="refresh-btn">Refresh Events</button>
+            <div id="events-list"></div>
+        </div>
+
+        <!-- Status Messages -->
+        <div id="status-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
